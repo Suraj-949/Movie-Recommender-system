@@ -1,0 +1,25 @@
+# Virtual environment
+.myenv/
+venv/
+
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# ML / Data files (IMPORTANT)
+*.pkl
+
+# OS / Editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+
+
+*.joblib
+
+
+.ipynb_checkpoints/
